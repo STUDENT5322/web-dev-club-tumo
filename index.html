@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Header Section -->
+        <header>
+            <h1>My Task Manager</h1>
+            <p class="subtitle">Do you're Daily Tasks</p>
+        </header>
+
+        <!-- Add Task Form -->
+        <section class="add-task-section">
+            <form id="task-form" class="task-form">
+                <input
+                    type="text"
+                    id="task-input"
+                    class="task-input"
+                    placeholder="Tell me youre task?"
+                    required
+                >
+                <button type="submit" class="btn btn-primary">Add Task</button>
+            </form>
+        </section>
+
+        <!-- Task Stats -->
+        <div class="task-stats">
+            <span id="total-tasks">Total: 0</span>
+            <span id="completed-tasks">Completed: 0</span>
+        </div>
+
+        <!-- Task List -->
+        <section class="task-list-section">
+            <ul id="task-list" class="task-list">
+                <!-- Tasks will be added here dynamically with JavaScript -->
+            </ul>
+        </section>
+
+        <!-- Empty State (shown when no tasks) -->
+        <div id="empty-state" class="empty-state">
+            <p>No tasks yet. Add one above to get started!</p>
+        </div>
+
+    </div>
+
+    <!-- Link to JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
